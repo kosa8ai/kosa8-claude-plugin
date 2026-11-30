@@ -1,7 +1,7 @@
 {
   "name": "kosa8",
-  "version": "0.2.0",
-  "description": "Secure infrastructure for AI agents. Run untrusted or agent-written code in a sealed microVM with kosa8: checkpoint before risky steps, rewind in about a second, fork to try variants, keep API keys on the host.",
+  "version": "0.3.0",
+  "description": "Zero Trust cybersecurity infrastructure for AI agents. Run untrusted or agent-written code in a sealed microVM with kosa8, on your machine or on kosa8 Cloud: egress closed by default, keys kept on the host, checkpoint and rewind, fork to try variants, a signed audit log.",
   "author": {
     "name": "kosa8",
     "email": "contact@kosa8.com",
@@ -11,17 +11,28 @@
   "repository": "https://github.com/kosa8ai/kosa8-claude-plugin",
   "license": "MIT",
   "keywords": [
-    "sandbox",
-    "microvm",
-    "security",
-    "mcp",
     "agents",
     "checkpoint",
-    "isolation"
+    "cloud",
+    "isolation",
+    "mcp",
+    "microvm",
+    "rl",
+    "sandbox",
+    "security",
+    "zero-trust"
   ],
   "icon": "./logo.png",
   "documentationUrl": "https://github.com/kosa8ai/kosa8-claude-plugin#readme",
   "supportUrl": "https://github.com/kosa8ai/kosa8-claude-plugin/issues",
   "privacyPolicyUrl": "https://kosa8.com/privacy/",
-  "termsOfServiceUrl": "https://github.com/AzmxAI/kosa8-releases/blob/main/LICENSE"
+  "termsOfServiceUrl": "https://kosa8.com/terms/",
+  "network": {
+    "hosts": [
+      "api.kosa8.com",
+      "app.kosa8.com",
+      "docs.kosa8.com",
+      "kosa8.com"
+    ]
+  }
 }

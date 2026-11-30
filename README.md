@@ -2,10 +2,10 @@
 
 ![kosa8](logo.png)
 
-**[kosa8](https://kosa8.com): Secure infrastructure for AI agents.**
+**[kosa8](https://kosa8.com): Zero Trust cybersecurity infrastructure for AI agents.**
 
 Give Claude a sealed machine to work in. This plugin connects Claude Code to
-[kosa8](https://kosa8.com), secure infrastructure for AI agents: every agent
+[kosa8](https://kosa8.com), Zero Trust cybersecurity infrastructure for AI agents: every agent
 gets its own sealed machine, a real microVM with its own kernel, not a
 container sharing the host's kernel.
 
@@ -92,6 +92,16 @@ claude plugin install kosa8@kosa8
 
 Restart Claude Code (or run `/reload-plugins`). Run `/mcp` to confirm the
 `kosa8` server is connected, and ask Claude to "check kosa8 status".
+
+### kosa8 Cloud (no local install needed)
+
+The plugin also adds the `kosa8-cloud` server, kosa8 Cloud's hosted MCP at
+`https://api.kosa8.com/mcp`. Run `/mcp`, choose `kosa8-cloud` and sign in to
+kosa8 in your browser (OAuth). New accounts start on Starter: free, no card,
+with $10 of one-time Cloud usage. The `kosa8-cloud` skill tells Claude when and
+how to use it: sandboxes on kosa8's hosts, GitHub repos and draft pull requests,
+preview URLs, fan-out and RL rollouts. If you only want local sandboxes, leave
+it signed out: it can do nothing until you sign in.
 
 ### Sharing host folders
 
