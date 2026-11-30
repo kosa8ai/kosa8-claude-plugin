@@ -3,6 +3,10 @@
     "kosa8": {
       "command": "${CLAUDE_PLUGIN_ROOT}/scripts/kosa8-mcp",
       "args": []
+    },
+    "kosa8-cloud": {
+      "type": "http",
+      "url": "https://api.kosa8.com/mcp"
     }
   }
 }
