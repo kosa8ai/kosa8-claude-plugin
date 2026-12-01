@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kosa8",
+  "version": "0.3.0",
+  "description": "Zero Trust cybersecurity infrastructure for AI agents. Run untrusted or agent-written code in sealed kosa8 Cloud microVMs: egress rules enforced on the host, secrets kept out of the sandbox, snapshots and forks, and a signed audit log.",
+  "author": {
+    "name": "kosa8",
+    "email": "contact@kosa8.com",
+    "url": "https://kosa8.com"
+  },
+  "homepage": "https://kosa8.com",
+  "repository": "https://github.com/kosa8ai/kosa8-claude-plugin",
+  "license": "MIT",
+  "keywords": ["sandbox", "microvm", "security", "zero-trust", "mcp", "agents", "code-execution"]
+}

@@ -227,6 +227,12 @@ kosa8 makes a GitHub token for that one repo and that one operation, valid for
 at most an hour. The token never enters the sandbox, and every use is in the
 audit log. See https://docs.kosa8.com/guides/cloud-github/.
 
+### GitHub Copilot and other Agent Plugins clients
+
+The repository root is also an [Agent Plugins](https://agent-plugins.org) 1.0.0
+plugin: `plugin.json`, `mcp.json` (the hosted kosa8 Cloud server) and the skills
+under `skills/`.
+
 ### Kiro
 
 [`kiro/kosa8`](kiro/kosa8) is a Kiro Power: `POWER.md`, `mcp.json` (the hosted
