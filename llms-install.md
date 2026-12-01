@@ -9,9 +9,10 @@ they want if it is not clear:
 - **Local:** sandboxes run as microVMs on the user's own machine, through the
   kosa8 runtime and its daemon. Go to "Option B" (steps 1 to 5).
 
-kosa8 is commercial software with no free tier: either way, the user needs a
-kosa8 account on a plan (plans start at $29 a month, https://kosa8.com/pricing/).
-Never create the account or enter card details for the user.
+Either way, the user needs a kosa8 account. New accounts start on Starter: free,
+no card, with $10 of one-time kosa8 Cloud usage; paid plans start at $29 a month
+(https://kosa8.com/pricing/). Never create the account or enter card details for
+the user.
 
 ## Option A: kosa8 Cloud
 

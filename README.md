@@ -227,6 +227,13 @@ kosa8 makes a GitHub token for that one repo and that one operation, valid for
 at most an hour. The token never enters the sandbox, and every use is in the
 audit log. See https://docs.kosa8.com/guides/cloud-github/.
 
+### Kiro
+
+[`kiro/kosa8`](kiro/kosa8) is a Kiro Power: `POWER.md`, `mcp.json` (the hosted
+server, OAuth sign-in) and a getting-started steering file. In Kiro, open the
+Powers panel, choose **Add Custom Power**, then **Import power from GitHub**, and
+give it `https://github.com/kosa8ai/kosa8-claude-plugin/tree/main/kiro/kosa8`.
+
 ## Privacy
 
 The kosa8 MCP server runs locally and talks to the kosa8 daemon on the same
@@ -240,10 +247,9 @@ Full policy: https://kosa8.com/privacy/
 
 ## Pricing
 
-kosa8 is commercial software with no free tier. The plugin files in this
-repository are free and MIT licensed, but using kosa8 needs an account on a
-plan: sign up, add a card and pick a plan. Plans start at $29 a month. See
-https://kosa8.com/pricing/.
+The plugin files in this repository are free and MIT licensed. kosa8 accounts
+start on Starter: free, no card, with $10 of one-time kosa8 Cloud usage and no
+time limit. Paid plans start at $29 a month. See https://kosa8.com/pricing/.
 
 ## Support and contact
 
