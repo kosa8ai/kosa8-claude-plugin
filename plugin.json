@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "kosa8",
   "version": "0.4.0",
-  "description": "Post-quantum-ready cybersecurity infrastructure for AI agents. Run untrusted or agent-written code, installs, builds and tests in sealed kosa8 Cloud microVMs: egress rules enforced on the host, secrets kept out of the sandbox, snapshots and forks, and an audit log signed with Ed25519 and ML-DSA-65.",
+  "description": "Post-quantum cybersecurity infrastructure for AI agents. Run untrusted or agent-written code, installs, builds and tests in sealed kosa8 Cloud microVMs: egress rules enforced on the host, secrets kept out of the sandbox, snapshots and forks, and an audit log signed with Ed25519 and ML-DSA-65.",
   "author": {
     "name": "kosa8",
     "email": "contact@kosa8.com",

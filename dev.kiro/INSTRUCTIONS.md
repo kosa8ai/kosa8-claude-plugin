@@ -2,7 +2,7 @@
 
 ## Overview
 
-kosa8 is post-quantum-ready cybersecurity infrastructure for AI agents. Every agent is
+kosa8 is post-quantum cybersecurity infrastructure for AI agents. Every agent is
 sealed in its own microVM, and every action is verified and recorded. This power
 connects Kiro to kosa8 Cloud's hosted MCP server, so the agent can run code you
 did not write, unfamiliar installs, builds and test suites in a sandbox on

@@ -2,10 +2,10 @@
 
 ![kosa8](logo.png)
 
-**[kosa8](https://kosa8.com): Post-quantum-ready cybersecurity infrastructure for AI agents.**
+**[kosa8](https://kosa8.com): Post-quantum cybersecurity infrastructure for AI agents.**
 
 Give Claude a sealed machine to work in. This plugin connects Claude Code to
-[kosa8](https://kosa8.com), Post-quantum-ready cybersecurity infrastructure for AI agents: every agent
+[kosa8](https://kosa8.com), Post-quantum cybersecurity infrastructure for AI agents: every agent
 gets its own sealed machine, a real microVM with its own kernel, not a
 container sharing the host's kernel.
 

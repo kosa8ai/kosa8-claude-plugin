@@ -1,7 +1,7 @@
 ---
 name: "kosa8"
 displayName: "Run agent code in sealed microVMs with kosa8"
-description: "Post-quantum-ready cybersecurity infrastructure for AI agents. Run code, builds, tests and servers in sealed kosa8 Cloud microVMs: egress rules enforced on the host, secrets kept out of the sandbox, snapshots and forks, and a signed audit log."
+description: "Post-quantum cybersecurity infrastructure for AI agents. Run code, builds, tests and servers in sealed kosa8 Cloud microVMs: egress rules enforced on the host, secrets kept out of the sandbox, snapshots and forks, and a signed audit log."
 keywords: ["kosa8", "sandbox", "microvm", "code execution", "security", "post-quantum", "isolation", "agents", "fork", "snapshot", "rl", "evals"]
 author: "kosa8"
 ---
@@ -10,7 +10,7 @@ author: "kosa8"
 
 ## Overview
 
-kosa8 is post-quantum-ready cybersecurity infrastructure for AI agents. Every agent is
+kosa8 is post-quantum cybersecurity infrastructure for AI agents. Every agent is
 sealed in its own microVM, and every action is verified and recorded. This power
 connects Kiro to kosa8 Cloud's hosted MCP server, so the agent can run code you
 did not write, unfamiliar installs, builds and test suites in a sandbox on

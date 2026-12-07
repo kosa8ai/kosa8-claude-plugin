@@ -1,7 +1,7 @@
 {
   "name": "kosa8",
   "version": "0.3.0",
-  "description": "Post-quantum-ready cybersecurity infrastructure for AI agents. Run untrusted or agent-written code in a sealed microVM with kosa8, on your machine or on kosa8 Cloud: egress closed by default, keys kept on the host, checkpoint and rewind, fork to try variants, a signed audit log.",
+  "description": "Post-quantum cybersecurity infrastructure for AI agents. Run untrusted or agent-written code in a sealed microVM with kosa8, on your machine or on kosa8 Cloud: egress closed by default, keys kept on the host, checkpoint and rewind, fork to try variants, a signed audit log.",
   "author": {
     "name": "kosa8",
     "email": "contact@kosa8.com",
