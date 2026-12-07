@@ -2,10 +2,10 @@
 
 ![kosa8](logo.png)
 
-**[kosa8](https://kosa8.com): Zero Trust cybersecurity infrastructure for AI agents.**
+**[kosa8](https://kosa8.com): Post-quantum-ready cybersecurity infrastructure for AI agents.**
 
 Give Claude a sealed machine to work in. This plugin connects Claude Code to
-[kosa8](https://kosa8.com), Zero Trust cybersecurity infrastructure for AI agents: every agent
+[kosa8](https://kosa8.com), Post-quantum-ready cybersecurity infrastructure for AI agents: every agent
 gets its own sealed machine, a real microVM with its own kernel, not a
 container sharing the host's kernel.
 
@@ -235,10 +235,15 @@ under `skills/`.
 
 ### Kiro
 
-[`kiro/kosa8`](kiro/kosa8) is a Kiro Power: `POWER.md`, `mcp.json` (the hosted
-server, OAuth sign-in) and a getting-started steering file. In Kiro, open the
-Powers panel, choose **Add Custom Power**, then **Import power from GitHub**, and
-give it `https://github.com/kosa8ai/kosa8-claude-plugin/tree/main/kiro/kosa8`.
+The repository root is a Kiro power in the Agent Plugins format: `plugin.json`,
+`mcp.json` (the hosted kosa8 Cloud server, OAuth sign-in), the skills under
+`skills/`, and `dev.kiro/` (`INSTRUCTIONS.md` and a getting-started steering
+file). In Kiro, open the Powers panel, choose **Add Custom Power**, then
+**Import power from GitHub**, and give it
+`https://github.com/kosa8ai/kosa8-claude-plugin`.
+
+[`kiro/kosa8`](kiro/kosa8) keeps the older `POWER.md` format for Kiro versions
+that need it.
 
 ## Privacy
 

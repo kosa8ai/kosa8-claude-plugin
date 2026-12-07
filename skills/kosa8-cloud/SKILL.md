@@ -5,7 +5,7 @@ description: Use kosa8 Cloud to run code, builds, tests, servers, fan-out jobs, 
 
 # kosa8 Cloud: sealed sandboxes on kosa8's hosts
 
-kosa8 is Zero Trust cybersecurity infrastructure for AI agents. kosa8 Cloud runs
+kosa8 is post-quantum-ready cybersecurity infrastructure for AI agents. kosa8 Cloud runs
 the same sealed microVMs as the local CLI on kosa8's hosts: each sandbox has its
 own kernel and disk, network rules enforced on the host, and every action written
 to a signed audit log. Files under `/workspace` persist between commands.
