@@ -254,6 +254,11 @@ and never reach kosa8. The policy lists everything the kosa8 software sends and
 when, including licence checks for paid licences, and how to turn all outbound
 calls off with `KOSA8_OFFLINE=1`.
 
+The hosted kosa8 Cloud server (`https://api.kosa8.com/mcp`, used by the Kiro
+power, the Copilot plugin and the `kosa8-cloud` skill) is different: your
+sandboxes run on kosa8's servers, and section 03 of the policy lists what kosa8
+holds for kosa8 Cloud and for how long.
+
 Full policy: https://kosa8.com/privacy/
 
 ## Pricing
