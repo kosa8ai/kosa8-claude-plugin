@@ -8,7 +8,7 @@ the browser. Never sign in, sign up, enter a card or buy anything for them.
 ## The usual loop
 
 1. `sandbox_create`: pick a template from `templates_list`, a size such as `4x8`,
-   and `ttl_s` so it is removed if you stop. Pass `repo` to clone one of the
+   and `ttl_s` with `on_timeout: "delete"` so it is removed if you stop. Pass `repo` to clone one of the
    person's GitHub repositories into it.
 2. `sandbox_exec` as many times as needed. A command may run 90 s; for installs,
    builds and test suites use `background: true` and poll `sandbox_exec_status`.
