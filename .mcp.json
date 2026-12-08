@@ -6,7 +6,7 @@
     },
     "kosa8-cloud": {
       "type": "http",
-      "url": "https://api.kosa8.com/mcp"
+      "url": "https://api.kosa8.com/mcp?toolsets=pqc"
     }
   }
 }

@@ -3,7 +3,7 @@
   "mcpServers": {
     "kosa8-cloud": {
       "type": "streamable-http",
-      "url": "https://api.kosa8.com/mcp"
+      "url": "https://api.kosa8.com/mcp?toolsets=pqc"
     }
   }
 }
