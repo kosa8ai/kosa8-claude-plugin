@@ -103,6 +103,19 @@ how to use it: sandboxes on kosa8's hosts, GitHub repos and draft pull requests,
 preview URLs, fan-out and RL rollouts. If you only want local sandboxes, leave
 it signed out: it can do nothing until you sign in.
 
+### Post-quantum readiness scan
+
+`/kosa8-pq-scan owner/name [endpoint ...]` scans a GitHub repository for
+quantum-vulnerable cryptography on kosa8 Cloud (the `kosa8-pq-scan` skill and
+the `pqc` toolset: `pqc_scan`, `pqc_job`, `pqc_posture`, `pqc_attest`,
+`pqc_verify`). kosa8's deterministic scanner checks the code in a fresh sandbox,
+optionally probes your endpoints for hybrid X25519MLKEM768, and Claude explains
+each finding with its file and line. The signed report is a self-assessment,
+not a certification. For help planning a migration, book a
+[post-quantum readiness review](https://kosa8.com/post-quantum-migration/).
+The plugin's server URL asks for the `pqc` toolset
+(`https://api.kosa8.com/mcp?toolsets=pqc`).
+
 ### Sharing host folders
 
 By default, agents cannot share any host directory into a sandbox. To let them
