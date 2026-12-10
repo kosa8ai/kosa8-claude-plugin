@@ -16,7 +16,7 @@ This plugin adds the `kosa8-cloud` MCP server (`https://api.kosa8.com/mcp`). The
 first time a tool is used, Claude Code asks the person to sign in to kosa8 in the
 browser (OAuth). Never sign in, sign up, enter a card or buy anything for them.
 
-New accounts start on Starter: free, no card. Paid plans start at $29 a month. Prices: https://kosa8.com/pricing.md
+kosa8 Cloud needs a paid plan: pick one at https://kosa8.com/pricing/. Prices: https://kosa8.com/pricing.md
 
 Without MCP, use the REST API with the person's `KOSA8_API_KEY` (they set it; never
 ask them to paste it into the chat): base `https://api.kosa8.com`, bearer auth,
