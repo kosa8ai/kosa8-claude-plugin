@@ -97,8 +97,7 @@ Restart Claude Code (or run `/reload-plugins`). Run `/mcp` to confirm the
 
 The plugin also adds the `kosa8-cloud` server, kosa8 Cloud's hosted MCP at
 `https://api.kosa8.com/mcp`. Run `/mcp`, choose `kosa8-cloud` and sign in to
-kosa8 in your browser (OAuth). New accounts start on Starter: free, no card,
-with $10 of one-time Cloud usage. The `kosa8-cloud` skill tells Claude when and
+kosa8 in your browser (OAuth). New accounts start on Starter: free, no card. The `kosa8-cloud` skill tells Claude when and
 how to use it: sandboxes on kosa8's hosts, GitHub repos and draft pull requests,
 preview URLs, fan-out and RL rollouts. If you only want local sandboxes, leave
 it signed out: it can do nothing until you sign in.
@@ -277,8 +276,7 @@ Full policy: https://kosa8.com/privacy/
 ## Pricing
 
 The plugin files in this repository are free and MIT licensed. kosa8 accounts
-start on Starter: free, no card, with $10 of one-time kosa8 Cloud usage and no
-time limit. Paid plans start at $29 a month. See https://kosa8.com/pricing/.
+start on Starter: free, no card. Paid plans start at $29 a month. See https://kosa8.com/pricing/.
 
 ## Support and contact
 

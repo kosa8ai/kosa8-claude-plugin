@@ -49,8 +49,7 @@ More toolsets (pipelines, browsers, bots) are listed by `kosa8_toolsets`.
 
 ## Account and pricing
 
-New accounts start on Starter: free, no card, with $10 of one-time kosa8 Cloud
-usage and no time limit. Paid plans start at $29 a month. Current prices:
+New accounts start on Starter: free, no card. Paid plans start at $29 a month. Current prices:
 https://kosa8.com/pricing.md
 
 ## Using an API key instead of OAuth
